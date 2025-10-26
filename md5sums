@@ -1,0 +1,9 @@
+cc4e1d92b040335ffbfdde65cbfa1d68  data/usr/lib/libarchive.so.13.7.7
+c04086eed8b3a79423eb93461439ddf6  data/usr/lib/libarchive.a
+448c928377f0e1d484cfbae827a65cd3  data/usr/lib/pkgconfig/libarchive.pc
+4e211315e4911a2af04d9667bbc3f827  data/usr/bin/bsdtar
+9b2fa2cbf126c243e56b39608233af82  data/usr/bin/bsdcpio
+5781c3758be0de550583610fc2bb4d3e  data/usr/bin/bsdcat
+832b8884e819bd81df8434e24bca7e76  data/usr/bin/bsdunzip
+6293154c820722693a930c80df1d06e5  data/usr/include/archive.h
+c5cfef381202a45e1d4434cb5f661db5  data/usr/include/archive_entry.h

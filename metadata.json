@@ -1,0 +1,33 @@
+{
+    "name": "bsdtar",
+    "version": "3.7.7",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "Multi-format archive and compression library with bsdtar/bsdcpio tools",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "BSD-2-Clause",
+    "tags": [
+        "archive",
+        "tar",
+        "compression",
+        "libarchive",
+        "bsdtar",
+        "utility"
+    ],
+    "homepage": "https://www.libarchive.org/",
+    "dependencies": [
+        "zlib",
+        "bzip2",
+        "xz",
+        "lz4",
+        "zstd",
+        "openssl"
+    ],
+    "conflicts": [],
+    "provides": [
+        "libarchive",
+        "tar-alternative"
+    ],
+    "replaces": [],
+    "conf": []
+}
